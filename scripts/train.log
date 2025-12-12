@@ -1,0 +1,105 @@
+Model_abbr: qwen2.5-3b
+save_path: qwen2.5-3b_questioner_v1
+RUN_ID=1765198598121604200
+vLLM services started with RUN_ID=1765198598121604200
+Start training questioner: /public/home/hongy/pretrained_models/Qwen2.5-3B-Instruct -> qwen2.5-3b_questioner_v1
+INFO 12-08 12:57:16 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:57:16 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:57:16 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:57:16 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:57:21 [importing.py:53] Triton module has been replaced with a placeholder.
+INFO 12-08 12:57:22 [__init__.py:239] Automatically detected platform cuda.
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/vllm_service_init/start_vllm_server.py", line 37, in <module>
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/vllm_service_init/start_vllm_server.py", line 37, in <module>
+  File "/public/home/hongy/sjcao/R-Zero-main/vllm_service_init/start_vllm_server.py", line 37, in <module>
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/vllm_service_init/start_vllm_server.py", line 37, in <module>
+    import stopit  # 1. Import the thread-safe 'stopit' library
+    import stopit  # 1. Import the thread-safe 'stopit' library
+    import stopit  # 1. Import the thread-safe 'stopit' library
+    ^^^^^^^^^^^^^
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'stopit'
+ModuleNotFoundError: No module named 'stopit'
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'stopit'
+    import stopit  # 1. Import the thread-safe 'stopit' library
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'stopit'
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/public/home/hongy/sjcao/R-Zero-main/verl/trainer/main.py", line 176, in <module>
+    main()
+  File "/public/home/hongy/sjcao/R-Zero-main/verl/trainer/main.py", line 169, in main
+    ray.init(runtime_env=runtime_env,num_cpus=16)
+  File "/public/home/hongy/miniconda3/csj_verl/lib/python3.12/site-packages/ray/_private/client_mode_hook.py", line 103, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/public/home/hongy/miniconda3/csj_verl/lib/python3.12/site-packages/ray/_private/worker.py", line 1780, in init
+    _global_node = ray._private.node.Node(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/public/home/hongy/miniconda3/csj_verl/lib/python3.12/site-packages/ray/_private/node.py", line 362, in __init__
+    self.start_head_processes()
+  File "/public/home/hongy/miniconda3/csj_verl/lib/python3.12/site-packages/ray/_private/node.py", line 1461, in start_head_processes
+    self.start_api_server(
+  File "/public/home/hongy/miniconda3/csj_verl/lib/python3.12/site-packages/ray/_private/node.py", line 1173, in start_api_server
+    self._webui_url, process_info = ray._private.services.start_api_server(
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/public/home/hongy/miniconda3/csj_verl/lib/python3.12/site-packages/ray/_private/services.py", line 1353, in start_api_server
+    time.sleep(0.1)
+KeyboardInterrupt
+scripts/questioner_train_penalty.sh: line 32: worker.reward.reward_function=./examples/reward_function/caller_penalty.py:compute_score: No such file or directory
+merging model
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/scripts/model_merger.py", line 66, in <module>
+    for filename in os.listdir(local_dir):
+                    ^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/public/home/hongy/sjcao/R-Zero-main/test_result/models/qwen2.5-3b_questioner_v1/global_step_5/actor'
+questioner training finished
+/public/home/hongy/sjcao/R-Zero-main/test_result
+start train solver qwen2.5-3b_solver_v1 /public/home/hongy/pretrained_models/Qwen2.5-3B-Instruct /public/home/hongy/sjcao/R-Zero-main/test_result/models/qwen2.5-3b_questioner_v1/global_step_5/actor/huggingface
+start generate question
+INFO 12-08 12:59:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:59:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:59:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:59:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:59:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:59:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:59:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-08 12:59:03 [__init__.py:239] Automatically detected platform cuda.
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/question_generate/question_generate.py", line 7, in <module>
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/question_generate/question_generate.py", line 7, in <module>
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/question_generate/question_generate.py", line 7, in <module>
+    from evaluation.datasets_loader import get_dataset_handler
+    from evaluation.datasets_loader import get_dataset_handler
+ModuleNotFoundError: No module named 'evaluation'
+ModuleNotFoundError: No module named 'evaluation'
+    from evaluation.datasets_loader import get_dataset_handler
+ModuleNotFoundError: No module named 'evaluation'
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/question_generate/question_generate.py", line 7, in <module>
+    from evaluation.datasets_loader import get_dataset_handler
+ModuleNotFoundError: No module named 'evaluation'
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/question_generate/question_generate.py", line 7, in <module>
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/question_generate/question_generate.py", line 7, in <module>
+    from evaluation.datasets_loader import get_dataset_handler
+ModuleNotFoundError: No module named 'evaluation'
+    from evaluation.datasets_loader import get_dataset_handler
+ModuleNotFoundError: No module named 'evaluation'
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/question_generate/question_generate.py", line 7, in <module>
+    from evaluation.datasets_loader import get_dataset_handler
+ModuleNotFoundError: No module named 'evaluation'
+Traceback (most recent call last):
+  File "/public/home/hongy/sjcao/R-Zero-main/question_generate/question_generate.py", line 7, in <module>
+    from evaluation.datasets_loader import get_dataset_handler
+ModuleNotFoundError: No module named 'evaluation'
